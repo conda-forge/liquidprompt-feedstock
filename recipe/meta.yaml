@@ -1,5 +1,5 @@
 {% set name = "liquidprompt" %}
-{% set version = "2.3.0" %}
+{% set version = "2.3.1" %}
 
 package:
   name: {{ name|lower }}
@@ -9,10 +9,10 @@ source:
   # The release asset, not the git archive: upstream only ships the generated
   # example config (liquidpromptrc-dist) in the release tarball.
   url: https://github.com/{{ name }}/{{ name }}/releases/download/v{{ version }}/{{ name }}-v{{ version }}.tar.gz
-  sha256: ff274d36f47f4fb6a34c6eb1eae2d58e51944a863b74031ff29c6c03ab011ec3
+  sha256: 4c7395a0c93aaa4476ced6727bc5317640ec2a96dddce3f406beb7e5cf82e3b0
 
 build:
-  number: 1
+  number: 0
   # The c stdlib is only in the build requirements to satisfy the osx CI
   # build scripts; its run_exports would otherwise pin __osx >=11.0 on a
   # package of shell scripts that runs on any macOS.
